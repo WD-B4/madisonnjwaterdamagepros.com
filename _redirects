@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves slug/index.html with trailing slashes natively.
+# No rules here on purpose, so there are no redirect loops.

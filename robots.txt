@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madisonnjwaterdamagepros.com/sitemap.xml
